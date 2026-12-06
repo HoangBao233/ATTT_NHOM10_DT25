@@ -1,0 +1,25 @@
+# ==============================================================================
+# Tên tệp: config/local.rules
+# Đề tài: ĐT25 - Phát hiện xâm nhập bằng Snort/Suricata (Nhóm 10)
+# Tác giả phụ trách (chia đều cho cả 4 thành viên để ai cũng có luật khi vấn đáp):
+#   - Luật 1-2 (SID 1000001 - 1000002): Bảo (Nhóm trưởng)
+#   - Luật 3   (SID 1000003): Tấn
+#   - Luật 4   (SID 1000004): Quang
+#   - Luật 5   (SID 1000005): Tùng
+# Ghi chú: Bổ sung nội dung luật ở Tuần 2.
+# ==============================================================================
+
+# [Bảo] Luật 1 (SID: 1000001): Phát hiện quét cổng TCP SYN
+# alert tcp any any -> $HOME_NET any (...)
+
+# [Bảo] Luật 2 (SID: 1000002): Phát hiện dò mật khẩu SSH (Brute-force)
+# alert tcp any any -> $HOME_NET 22 (...)
+
+# [Tấn] Luật 3 (SID: 1000003): Phát hiện truy vấn DNS bất thường
+# alert udp any any -> any 53 (...)
+
+# [Quang] Luật 4 (SID: 1000004): Phát hiện tấn công Web / quét đường dẫn HTTP
+# alert http any any -> $HOME_NET any (...)
+
+# [Tùng] Luật 5 (SID: 1000005): Phát hiện ngập lụt ICMP hoặc quét bất thường
+# alert icmp any any -> $HOME_NET any (...)

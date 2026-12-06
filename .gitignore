@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Live runtime logs (chỉ commit minh chứng đã chọn vào evidence/)
+evidence/live/
+*.tmp
