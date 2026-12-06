@@ -1,0 +1,2 @@
+12/06/2026-12:11:37.213338  [**] [1:1000001:1] DT25 [Bao] Phat hien quet cong TCP SYN (Port Scan) [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.28.0.20:48550 -> 172.28.0.10:122
+12/06/2026-12:11:55.986781  [**] [1:1000002:1] DT25 [Bao] Phat hien do mat khau SSH (Brute-force) [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.28.0.20:45800 -> 172.28.0.10:22

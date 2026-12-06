@@ -15,4 +15,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 EXPOSE 22 53/udp 80
 
+COPY dnsmasq.conf /etc/dnsmasq.d/lab.conf
+
 CMD ["/bin/bash", "-c", "service nginx start && service dnsmasq start && /usr/sbin/sshd -D"]

@@ -23,10 +23,10 @@ services:
       - NET_RAW
       - SYS_NICE
     volumes:
-      - ./config/local.rules:/etc/suricata/rules/local.rules:ro
+      - ./config/local.rules:/rules/local.rules:ro
       - ./data:/data:ro
       - ./evidence:/var/log/suricata
-    command: ["-i", "eth0", "-k", "none", "-S", "/etc/suricata/rules/local.rules"]
+    command: ["-i", "eth0", "-k", "none", "-S", "/rules/local.rules"]
 
   attacker:
     build:
