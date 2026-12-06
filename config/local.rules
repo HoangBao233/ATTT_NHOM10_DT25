@@ -25,4 +25,5 @@ alert dns any any -> any 53 (msg:"DT25 [Tan] Phat hien truy van DNS bat thuong (
 # alert http any any -> $HOME_NET any (...)
 
 # [Tùng] Luật 5 (SID: 1000005): Phát hiện ngập lụt ICMP hoặc quét bất thường
-# alert icmp any any -> $HOME_NET any (...)
+# Tham số dễ tinh chỉnh khi vấn đáp: threshold (count 20, seconds 5) trên gói ICMP Echo Request (itype:8)
+alert icmp any any -> $HOME_NET any (msg:"DT25 [Tung] Phat hien ngap lut ICMP / quet ICMP bat thuong"; itype:8; threshold:type both, track by_src, count 20, seconds 5; classtype:attempted-dos; sid:1000005; rev:1;)
