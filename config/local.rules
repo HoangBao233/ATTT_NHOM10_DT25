@@ -15,8 +15,9 @@
 # [Bảo] Luật 2 (SID: 1000002): Phát hiện dò mật khẩu SSH (Brute-force)
 # alert tcp any any -> $HOME_NET 22 (...)
 
-# [Tấn] Luật 3 (SID: 1000003): Phát hiện truy vấn DNS bất thường
-# alert udp any any -> any 53 (...)
+# [Tấn] Luật 3 (SID: 1000003): Phát hiện truy vấn DNS bất thường (tên miền dài nghi DNS tunneling)
+# Tham số dễ tinh chỉnh khi vấn đáp: bsize:>50 (độ dài tên miền truy vấn tính theo byte)
+alert dns any any -> any 53 (msg:"DT25 [Tan] Phat hien truy van DNS bat thuong (ten mien qua dai nghi DNS tunneling)"; flow:to_server; dns.query; bsize:>50; classtype:bad-unknown; sid:1000003; rev:1;)
 
 # [Quang] Luật 4 (SID: 1000004): Phát hiện tấn công Web / quét đường dẫn HTTP
 # alert http any any -> $HOME_NET any (...)
