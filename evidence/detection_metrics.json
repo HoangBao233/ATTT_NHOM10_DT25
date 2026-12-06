@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "signature_only": {
+      "mode": "signature",
+      "tp": 5,
+      "fn": 3,
+      "fp": 0,
+      "tn": 4,
+      "detection_rate_tpr": 0.625,
+      "false_positive_rate_fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.7692
+    },
+    "signature_plus_anomaly": {
+      "mode": "hybrid",
+      "tp": 8,
+      "fn": 0,
+      "fp": 0,
+      "tn": 4,
+      "detection_rate_tpr": 1.0,
+      "false_positive_rate_fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0
+    }
+  },
+  "scenarios": [
+    {
+      "scenario_id": "SC01",
+      "name": "Normal HTTP browsing",
+      "expected_label": "benign",
+      "category": "baseline",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 0,
+      "anomaly_detectors": [],
+      "signature_detected": false,
+      "hybrid_detected": false
+    },
+    {
+      "scenario_id": "SC02",
+      "name": "Normal DNS queries",
+      "expected_label": "benign",
+      "category": "baseline",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 0,
+      "anomaly_detectors": [],
+      "signature_detected": false,
+      "hybrid_detected": false
+    },
+    {
+      "scenario_id": "SC03",
+      "name": "Normal single SSH login",
+      "expected_label": "benign",
+      "category": "baseline",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 0,
+      "anomaly_detectors": [],
+      "signature_detected": false,
+      "hybrid_detected": false
+    },
+    {
+      "scenario_id": "SC04",
+      "name": "Fast TCP SYN port scan (nmap -sS) [Luat 1 - Bao]",
+      "expected_label": "attack",
+      "category": "standard_attack",
+      "signature_alerts": 1,
+      "signature_sids": [
+        1000001
+      ],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_port_scan"
+      ],
+      "signature_detected": true,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC05",
+      "name": "SSH brute-force attack (hydra) [Luat 2 - Bao]",
+      "expected_label": "attack",
+      "category": "standard_attack",
+      "signature_alerts": 1,
+      "signature_sids": [
+        1000002
+      ],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_ssh_bruteforce"
+      ],
+      "signature_detected": true,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC06",
+      "name": "Oversized DNS tunneling query [Luat 3 - Tan]",
+      "expected_label": "attack",
+      "category": "standard_attack",
+      "signature_alerts": 1,
+      "signature_sids": [
+        1000003
+      ],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_dns_tunneling"
+      ],
+      "signature_detected": true,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC07",
+      "name": "Standard HTTP SQL injection (UNION SELECT) [Luat 4 - Quang]",
+      "expected_label": "attack",
+      "category": "standard_attack",
+      "signature_alerts": 1,
+      "signature_sids": [
+        1000004
+      ],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_http_evasion"
+      ],
+      "signature_detected": true,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC08",
+      "name": "ICMP echo flood (hping3) [Luat 5 - Tung]",
+      "expected_label": "attack",
+      "category": "standard_attack",
+      "signature_alerts": 1,
+      "signature_sids": [
+        1000005
+      ],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_icmp_flood"
+      ],
+      "signature_detected": true,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC09",
+      "name": "Boundary: 3 normal SSH logins (duoi nguong 5)",
+      "expected_label": "benign",
+      "category": "boundary",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 0,
+      "anomaly_detectors": [],
+      "signature_detected": false,
+      "hybrid_detected": false
+    },
+    {
+      "scenario_id": "SC10",
+      "name": "Evasion 1: Slow low-rate TCP SYN scan (ne cua so 5s)",
+      "expected_label": "attack",
+      "category": "evasion",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_port_scan"
+      ],
+      "signature_detected": false,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC11",
+      "name": "Evasion 2: Obfuscated & double-encoded HTTP SQLi",
+      "expected_label": "attack",
+      "category": "evasion",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 2,
+      "anomaly_detectors": [
+        "anomaly_http_evasion"
+      ],
+      "signature_detected": false,
+      "hybrid_detected": true
+    },
+    {
+      "scenario_id": "SC12",
+      "name": "Evasion 3: Short high-entropy DNS tunneling (<55B)",
+      "expected_label": "attack",
+      "category": "evasion",
+      "signature_alerts": 0,
+      "signature_sids": [],
+      "anomaly_findings": 1,
+      "anomaly_detectors": [
+        "anomaly_dns_tunneling"
+      ],
+      "signature_detected": false,
+      "hybrid_detected": true
+    }
+  ]
+}

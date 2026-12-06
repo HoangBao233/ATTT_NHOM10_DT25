@@ -1,0 +1,17 @@
+[75 - Suricata-Main] 2026-12-06 13:12:57 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in USER mode
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: cpu: CPUs/cores online: 4
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: suricata: Setting engine mode to IDS mode by default
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: exception-policy: master exception-policy set to: auto
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: logopenfile: fast output device (regular) initialized: fast.log
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: logopenfile: stats output device (regular) initialized: stats.log
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: detect: 1 rule files processed. 1 rules successfully loaded, 0 rules failed, 0 rules skipped
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: detect: 1 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[81 - RX#01] 2026-12-06 13:12:57 Info: pcap: Starting file run for /data/pcaps/HTTP_BENIGN_SELECT.pcap
+[75 - Suricata-Main] 2026-12-06 13:12:57 Notice: threads: Threads created -> RX: 1 W: 4 FM: 1 FR: 1   Engine started.
+[81 - RX#01] 2026-12-06 13:12:57 Info: pcap: pcap file /data/pcaps/HTTP_BENIGN_SELECT.pcap end of file reached (pcap err code 0)
+[75 - Suricata-Main] 2026-12-06 13:12:57 Notice: suricata: Signal Received.  Stopping engine.
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: suricata: time elapsed 0.096s
+[81 - RX#01] 2026-12-06 13:12:57 Notice: pcap: read 1 file, 13 packets, 1766 bytes
+[75 - Suricata-Main] 2026-12-06 13:12:57 Info: counters: Alerts: 0

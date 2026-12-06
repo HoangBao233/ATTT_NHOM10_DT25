@@ -1,0 +1,1 @@
+12/06/2026-13:39:28.098346  [**] [1:1000001:1] DT25 [Bao] TCP SYN Port Scan Detected [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.28.0.20:51363 -> 172.28.0.10:29

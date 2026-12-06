@@ -1,0 +1,1 @@
+12/06/2026-13:39:44.826254  [**] [1:1000004:1] DT25 [Quang] HTTP SQL Injection Attempt [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 172.28.0.20:54804 -> 172.28.0.10:80

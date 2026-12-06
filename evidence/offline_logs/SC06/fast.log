@@ -1,0 +1,1 @@
+12/06/2026-13:39:40.490329  [**] [1:1000003:1] DT25 [Tan] Anomalous DNS Query (Tunneling) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 172.28.0.20:34348 -> 172.28.0.10:53
