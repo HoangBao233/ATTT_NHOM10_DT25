@@ -1,0 +1,35 @@
+{
+  "naive_rule": {
+    "mode": "signature",
+    "tp": 2,
+    "fn": 0,
+    "fp": 1,
+    "tn": 1,
+    "detection_rate_tpr": 1.0,
+    "false_positive_rate_fpr": 0.5,
+    "precision": 0.6667,
+    "f1_score": 0.8
+  },
+  "tuned_signature_only": {
+    "mode": "signature",
+    "tp": 1,
+    "fn": 1,
+    "fp": 0,
+    "tn": 2,
+    "detection_rate_tpr": 0.5,
+    "false_positive_rate_fpr": 0.0,
+    "precision": 1.0,
+    "f1_score": 0.6667
+  },
+  "tuned_plus_anomaly": {
+    "mode": "hybrid",
+    "tp": 2,
+    "fn": 0,
+    "fp": 0,
+    "tn": 2,
+    "detection_rate_tpr": 1.0,
+    "false_positive_rate_fpr": 0.0,
+    "precision": 1.0,
+    "f1_score": 1.0
+  }
+}

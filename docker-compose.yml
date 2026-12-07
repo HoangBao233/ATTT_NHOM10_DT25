@@ -8,6 +8,10 @@ services:
       dockerfile: victim.Dockerfile
     container_name: dt25_victim
     hostname: victim
+    volumes:
+      - ./data/demo_keys:/run/demo_keys:ro
+      - ./data:/data:rw
+      - ./evidence:/evidence:rw
     networks:
       lab_net:
         ipv4_address: 172.28.0.10
@@ -23,10 +27,10 @@ services:
       - NET_RAW
       - SYS_NICE
     volumes:
-      - ./config/local.rules:/rules/local.rules:ro
+      - ./config:/opt/dt25_config:ro
       - ./data:/data:ro
-      - ./evidence:/var/log/suricata
-    command: ["-i", "eth0", "-k", "none", "-S", "/rules/local.rules"]
+      - ./evidence:/var/log/suricata:rw
+    command: ["-i", "eth0", "-k", "none", "-S", "/opt/dt25_config/local.rules"]
 
   attacker:
     build:
@@ -37,9 +41,13 @@ services:
     depends_on:
       - victim
       - ids
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
     volumes:
-      - ./data:/data
+      - ./data:/data:ro
       - ./tests:/tests:ro
+      - ./evidence:/evidence:rw
     networks:
       lab_net:
         ipv4_address: 172.28.0.20

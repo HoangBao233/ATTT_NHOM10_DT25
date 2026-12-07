@@ -1,2 +1,15 @@
-12/06/2026-12:11:37.213338  [**] [1:1000001:1] DT25 [Bao] Phat hien quet cong TCP SYN (Port Scan) [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.28.0.20:48550 -> 172.28.0.10:122
-12/06/2026-12:11:55.986781  [**] [1:1000002:1] DT25 [Bao] Phat hien do mat khau SSH (Brute-force) [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.28.0.20:45800 -> 172.28.0.10:22
+12/06/2026-09:58:21.004337  [**] [1:1000001:1] DT25 [Bao] TCP SYN Port Scan Detected [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.28.0.20:44381 -> 172.28.0.10:27
+12/06/2026-09:58:24.741354  [**] [1:1000002:1] DT25 [Bao] SSH Brute-Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.28.0.20:35402 -> 172.28.0.10:22
+12/06/2026-09:58:31.420049  [**] [1:1000003:1] DT25 [Tan] Anomalous DNS Query (Tunneling) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 172.28.0.20:56216 -> 172.28.0.10:53
+12/06/2026-09:58:34.675934  [**] [1:1000004:1] DT25 [Quang] HTTP SQL Injection Attempt [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 172.28.0.20:32974 -> 172.28.0.10:80
+12/06/2026-09:58:38.298415  [**] [1:1000005:1] DT25 [Tung] ICMP Echo Flood Detected [**] [Classification: Misc Attack] [Priority: 2] {ICMP} 172.28.0.20:8 -> 172.28.0.10:0
+12/06/2026-09:59:59.180366  [**] [1:1000001:1] DT25 [Bao] TCP SYN Port Scan Detected [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.28.0.20:51047 -> 172.28.0.10:43
+12/06/2026-10:00:02.923949  [**] [1:1000002:1] DT25 [Bao] SSH Brute-Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.28.0.20:43956 -> 172.28.0.10:22
+12/06/2026-10:00:09.642889  [**] [1:1000003:1] DT25 [Tan] Anomalous DNS Query (Tunneling) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 172.28.0.20:55634 -> 172.28.0.10:53
+12/06/2026-10:00:12.886324  [**] [1:1000004:1] DT25 [Quang] HTTP SQL Injection Attempt [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 172.28.0.20:52712 -> 172.28.0.10:80
+12/06/2026-10:00:16.469683  [**] [1:1000005:1] DT25 [Tung] ICMP Echo Flood Detected [**] [Classification: Misc Attack] [Priority: 2] {ICMP} 172.28.0.20:8 -> 172.28.0.10:0
+12/06/2026-13:39:28.097337  [**] [1:1000001:1] DT25 [Bao] TCP SYN Port Scan Detected [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 172.28.0.20:51363 -> 172.28.0.10:43
+12/06/2026-13:39:33.103170  [**] [1:1000002:1] DT25 [Bao] SSH Brute-Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.28.0.20:37000 -> 172.28.0.10:22
+12/06/2026-13:39:40.490333  [**] [1:1000003:1] DT25 [Tan] Anomalous DNS Query (Tunneling) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 172.28.0.20:34348 -> 172.28.0.10:53
+12/06/2026-13:39:44.826255  [**] [1:1000004:1] DT25 [Quang] HTTP SQL Injection Attempt [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 172.28.0.20:54804 -> 172.28.0.10:80
+12/06/2026-13:39:48.866860  [**] [1:1000005:1] DT25 [Tung] ICMP Echo Flood Detected [**] [Classification: Misc Attack] [Priority: 2] {ICMP} 172.28.0.20:8 -> 172.28.0.10:0

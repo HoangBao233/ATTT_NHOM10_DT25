@@ -1,0 +1,1 @@
+12/06/2026-13:12:52.679211  [**] [1:1000104:1] DT25 [Quang] Naive SQLi Keyword select [**] [Classification: (null)] [Priority: 3] {TCP} 172.28.0.20:37158 -> 172.28.0.10:80

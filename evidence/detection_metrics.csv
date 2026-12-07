@@ -1,0 +1,13 @@
+scenario_id,name,expected_label,category,signature_alerts,signature_sids,anomaly_findings,anomaly_detectors,signature_detected,hybrid_detected
+SC01,Normal HTTP browsing,benign,baseline,0,,0,,False,False
+SC02,Normal DNS queries,benign,baseline,0,,0,,False,False
+SC03,Normal single SSH login,benign,baseline,0,,0,,False,False
+SC04,Fast TCP SYN port scan (nmap -sS) [Luat 1 - Bao],attack,standard_attack,1,1000001,1,anomaly_port_scan,True,True
+SC05,SSH brute-force attack (hydra) [Luat 2 - Bao],attack,standard_attack,1,1000002,1,anomaly_ssh_bruteforce,True,True
+SC06,Oversized DNS tunneling query [Luat 3 - Tan],attack,standard_attack,1,1000003,1,anomaly_dns_tunneling,True,True
+SC07,Standard HTTP SQL injection (UNION SELECT) [Luat 4 - Quang],attack,standard_attack,1,1000004,1,anomaly_http_evasion,True,True
+SC08,ICMP echo flood (hping3) [Luat 5 - Tung],attack,standard_attack,1,1000005,1,anomaly_icmp_flood,True,True
+SC09,Boundary: 3 normal SSH logins (duoi nguong 5),benign,boundary,0,,0,,False,False
+SC10,Evasion 1: Slow low-rate TCP SYN scan (ne cua so 5s),attack,evasion,0,,1,anomaly_port_scan,False,True
+SC11,Evasion 2: Obfuscated & double-encoded HTTP SQLi,attack,evasion,0,,2,anomaly_http_evasion,False,True
+SC12,Evasion 3: Short high-entropy DNS tunneling (<55B),attack,evasion,0,,1,anomaly_dns_tunneling,False,True

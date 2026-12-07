@@ -1,0 +1,1 @@
+12/06/2026-13:39:33.103188  [**] [1:1000002:1] DT25 [Bao] SSH Brute-Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.28.0.20:37002 -> 172.28.0.10:22

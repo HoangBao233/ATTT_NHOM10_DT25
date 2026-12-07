@@ -1,0 +1,1 @@
+alert http any any -> $HOME_NET any (msg:"DT25 [Quang] Naive SQLi Keyword select"; flow:established,to_server; http.uri; content:"select"; nocase; sid:1000104; rev:1;)

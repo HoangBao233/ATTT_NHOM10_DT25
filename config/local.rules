@@ -6,7 +6,6 @@
 #   - Luật 3   (SID 1000003): Tấn
 #   - Luật 4   (SID 1000004): Quang
 #   - Luật 5   (SID 1000005): Tùng
-# Ghi chú: Bổ sung nội dung luật ở Tuần 2.
 # ==============================================================================
 
 # [Bảo] Luật 1 (SID: 1000001): Phát hiện quét cổng TCP SYN
@@ -21,8 +20,8 @@ alert tcp any any -> $HOME_NET 22 (msg:"DT25 [Bao] Phat hien do mat khau SSH (Br
 # Tham số dễ tinh chỉnh khi vấn đáp: bsize:>50 (độ dài tên miền truy vấn tính theo byte)
 alert dns any any -> any 53 (msg:"DT25 [Tan] Phat hien truy van DNS bat thuong (ten mien qua dai nghi DNS tunneling)"; flow:to_server; dns.query; bsize:>50; classtype:bad-unknown; sid:1000003; rev:1;)
 
-# [Quang] Luật 4 (SID: 1000004): Phát hiện tấn công Web / quét đường dẫn HTTP
-# alert http any any -> $HOME_NET any (...)
+# [Quang] Luật 4 (SID: 1000004): Phát hiện tấn công Web HTTP SQL Injection (UNION SELECT)
+alert http any any -> $HOME_NET any (msg:"DT25 [Quang] HTTP SQL Injection Attempt"; flow:established,to_server; http.uri; pcre:"/union\s+select/i"; classtype:web-application-attack; sid:1000004; rev:1;)
 
-# [Tùng] Luật 5 (SID: 1000005): Phát hiện ngập lụt ICMP hoặc quét bất thường
-# alert icmp any any -> $HOME_NET any (...)
+# [Tùng] Luật 5 (SID: 1000005): Phát hiện ngập lụt ICMP Echo (Ping Flood)
+alert icmp any any -> $HOME_NET any (msg:"DT25 [Tung] ICMP Echo Flood Detected"; itype:8; threshold:type both, track by_src, count 10, seconds 5; classtype:misc-attack; sid:1000005; rev:1;)

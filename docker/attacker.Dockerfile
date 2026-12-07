@@ -9,6 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     dnsutils \
     openssh-client \
+    sshpass \
     tcpdump \
     iputils-ping \
     python3 \
